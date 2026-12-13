@@ -10,6 +10,10 @@ git = "https://github.com/iced-rs/cryoglyph.git"
 rev = "e429a025df36ab8145708acb309080ae3deec17a"
 replace-with = "vendored-sources"
 
+[source."git+https://github.com/jackpot51/appstream"]
+git = "https://github.com/jackpot51/appstream"
+replace-with = "vendored-sources"
+
 [source."git+https://github.com/jackpot51/rust-atomicwrites"]
 git = "https://github.com/jackpot51/rust-atomicwrites"
 replace-with = "vendored-sources"
@@ -38,9 +42,8 @@ replace-with = "vendored-sources"
 git = "https://github.com/pop-os/cosmic-panel"
 replace-with = "vendored-sources"
 
-[source."git+https://github.com/pop-os/cosmic-protocols//?rev=c0cff4d"]
-git = "https://github.com/pop-os/cosmic-protocols//"
-rev = "c0cff4d"
+[source."git+https://github.com/pop-os/cosmic-protocols"]
+git = "https://github.com/pop-os/cosmic-protocols"
 replace-with = "vendored-sources"
 
 [source."git+https://github.com/pop-os/cosmic-randr"]
@@ -71,6 +74,10 @@ replace-with = "vendored-sources"
 [source."git+https://github.com/pop-os/softbuffer?tag=cosmic-4.0"]
 git = "https://github.com/pop-os/softbuffer"
 tag = "cosmic-4.0"
+replace-with = "vendored-sources"
+
+[source."git+https://github.com/pop-os/system-updater"]
+git = "https://github.com/pop-os/system-updater"
 replace-with = "vendored-sources"
 
 [source."git+https://github.com/pop-os/window_clipboard.git?tag=sctk-0.20"]
